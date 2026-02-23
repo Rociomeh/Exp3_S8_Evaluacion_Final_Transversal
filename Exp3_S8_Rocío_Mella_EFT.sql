@@ -1,0 +1,1 @@
+SELECT * FROM detalle_diario_huespedes;
